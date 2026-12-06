@@ -2,7 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const path = require('path');
 const bcrypt = require('bcrypt');
-const jwt = require('jsonwebtoken');
+const jwt = require("jsonwebtoken");
 const router = express.Router();
 require('dotenv').config();
 const db = require('./db');
@@ -59,7 +59,6 @@ router.post('/api/getCropDetails', (req, res) => {
 });
 
 // Render dynamically products
-app.use('/assets', express.static(path.join(__dirname, '../front-end/assets')));
 app.get('/api/products', (req, res) => {
   const query = 'SELECT * FROM products';
   db.query(query, (err, results) => {

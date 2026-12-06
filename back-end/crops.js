@@ -1,6 +1,6 @@
 
 class Rice {
-  pic = "/assets/crops/rice.png";
+  pic = "assets/crops/rice.png";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow="खरीफ मौसम (मानसून सीजन): जून-जुलाई";
@@ -38,7 +38,7 @@ class Rice {
 }
 
 class Wheat {
-  pic = "/assets/crops/wheat.png";
+  pic = "assets/crops/wheat.png";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "रबी सीजन (सर्दियों का मौसम): अक्टूबर-नवंबर";
@@ -72,7 +72,7 @@ class Wheat {
 }
 
 class Lentils {
-  pic = "/assets/crops/lentils.png";
+  pic = "assets/crops/lentils.png";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "रबी सीजन (सर्दियों का मौसम): अक्टूबर-नवंबर";
@@ -106,7 +106,7 @@ class Lentils {
 }
 
 class Cotton {
-  pic = "/assets/crops/cotton.jpg";
+  pic = "assets/crops/cotton.jpg";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "खरीफ सीजन (मानसून का मौसम): जून-जुलाई";
@@ -140,7 +140,7 @@ class Cotton {
 }
 
 class Maize {
-  pic = "/assets/crops/maize.png";
+  pic = "assets/crops/maize.png";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "खरीफ सीजन (मानसून का मौसम): जून-जुलाई";
@@ -173,7 +173,7 @@ class Maize {
   }
 }
 class SugarCane {
-  pic = "/assets/crops/sugarcane.png";
+  pic = "assets/crops/sugarcane.png";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow =
@@ -210,7 +210,7 @@ class SugarCane {
 
 
 class Soybeans {
-  pic = "/assets/crops/soyabean.jpg";
+  pic = "assets/crops/soyabean.jpg";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "खरीफ सीजन (मानसून का मौसम): जून-जुलाई";
@@ -245,7 +245,7 @@ class Soybeans {
 
 
 class Groundnuts {
-  pic = "/assets/crops/peanuts.jpg";
+  pic = "assets/crops/peanuts.jpg";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "खरीफ सीजन (मानसून का मौसम): जून-जुलाई";
@@ -279,7 +279,7 @@ class Groundnuts {
 }
 
 class Millets {
-  pic = "/assets/crops/millet.jpg";
+  pic = "assets/crops/millet.jpg";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "खरीफ सीजन (मानसून का मौसम): जून-जुलाई";
@@ -313,7 +313,7 @@ class Millets {
 }
 
 class Coffee {
-  pic = "/assets/crops/coffee.jpg";
+  pic = "assets/crops/coffee.jpg";
   constructor(lang) {
     if (lang == "hi") {
       this.BestSeasonToGrow = "पूरे वर्ष, वर्षा ऋतु में रोपण";
@@ -351,7 +351,7 @@ class Coffee {
 // newly added 
 
 class Barley {
-  pic = "/assets/crops/barley.png";
+  pic = "assets/crops/barley.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -385,7 +385,7 @@ class Barley {
   }
 }
 class Sorghum {
-  pic = "/assets/crops/sorghum.png";
+  pic = "assets/crops/sorghum.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -420,7 +420,7 @@ class Sorghum {
 }
 
 class Oats {
-  pic = "/assets/crops/oats.png";
+  pic = "assets/crops/oats.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -455,7 +455,7 @@ class Oats {
 }
 
 class FingerMillet {
-  pic = "/assets/crops/finger_millet.png";
+  pic = "assets/crops/finger_millet.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -489,7 +489,7 @@ class FingerMillet {
   }
 }
 class Chickpeas {
-  pic = "/assets/crops/chickpeas.png";
+  pic = "assets/crops/chickpeas.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -524,7 +524,7 @@ class Chickpeas {
 }
 
 class PigeonPeas {
-  pic = "/assets/crops/pigeon_peas.png";
+  pic = "assets/crops/pigeon_peas.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -559,7 +559,7 @@ class PigeonPeas {
 }
 
 class MungBeans {
-  pic = "/assets/crops/mung_beans.png";
+  pic = "assets/crops/mung_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -594,7 +594,7 @@ class MungBeans {
 }
 
 class UradBeans {
-  pic = "/assets/crops/urad_beans.png";
+  pic = "assets/crops/urad_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -629,7 +629,7 @@ class UradBeans {
 }
 
 class MoongBeans {
-  pic = "/assets/crops/moong_beans.png";
+  pic = "assets/crops/moong_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -664,7 +664,7 @@ class MoongBeans {
 }
 
 class BlackGram {
-  pic = "/assets/crops/black_gram.png";
+  pic = "assets/crops/black_gram.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -699,7 +699,7 @@ class BlackGram {
 }
 
 class Cowpeas {
-  pic = "/assets/crops/cowpeas.png";
+  pic = "assets/crops/cowpeas.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -735,7 +735,7 @@ class Cowpeas {
 
 
 class Peas {
-  pic = "/assets/crops/peas.png";
+  pic = "assets/crops/peas.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -770,7 +770,7 @@ class Peas {
 }
 
 class BroadBeans {
-  pic = "/assets/crops/broad_beans.png";
+  pic = "assets/crops/broad_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -805,7 +805,7 @@ class BroadBeans {
 }
 
 class FavaBeans {
-  pic = "/assets/crops/fava_beans.png";
+  pic = "assets/crops/fava_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -840,7 +840,7 @@ class FavaBeans {
 }
 
 class KidneyBeans {
-  pic = "/assets/crops/kidney_beans.png";
+  pic = "assets/crops/kidney_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -875,7 +875,7 @@ class KidneyBeans {
 }
 
 class LimaBeans {
-  pic = "/assets/crops/lima_beans.png";
+  pic = "assets/crops/lima_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -910,7 +910,7 @@ class LimaBeans {
 }
 
 class SnapBeans {
-  pic = "/assets/crops/snap_beans.png";
+  pic = "assets/crops/snap_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -945,7 +945,7 @@ class SnapBeans {
 }
 
 class AdzukiBeans {
-  pic = "/assets/crops/adzuki_beans.png";
+  pic = "assets/crops/adzuki_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -980,7 +980,7 @@ class AdzukiBeans {
 }
 
 class CranberryBeans {
-  pic = "/assets/crops/cranberry_beans.png";
+  pic = "assets/crops/cranberry_beans.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1014,7 +1014,7 @@ class CranberryBeans {
   }
 }
 class Coconut {
-  pic = "/assets/crops/coconut.png";
+  pic = "assets/crops/coconut.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1048,7 +1048,7 @@ class Coconut {
   }
 }
 class Palm {
-  pic = "/assets/crops/palm.png";
+  pic = "assets/crops/palm.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1082,7 +1082,7 @@ class Palm {
   }
 }
 class Castor {
-  pic = "/assets/crops/castor.png";
+  pic = "assets/crops/castor.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1117,7 +1117,7 @@ class Castor {
 }
 
 class Linseed {
-  pic = "/assets/crops/linseed.png";
+  pic = "assets/crops/linseed.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1152,7 +1152,7 @@ class Linseed {
 }
 
 class Safflower {
-  pic = "/assets/crops/safflower.png";
+  pic = "assets/crops/safflower.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1186,7 +1186,7 @@ class Safflower {
   }
 }
 class Mustard {
-  pic = "/assets/crops/mustard.png";
+  pic = "assets/crops/mustard.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1221,7 +1221,7 @@ class Mustard {
 }
 
 class Rapeseed {
-  pic = "/assets/crops/rapeseed.png";
+  pic = "assets/crops/rapeseed.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1256,7 +1256,7 @@ class Rapeseed {
 }
 
 class Sunflower {
-  pic = "/assets/crops/sunflower.png";
+  pic = "assets/crops/sunflower.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1291,7 +1291,7 @@ class Sunflower {
 }
 
 class Sesame {
-  pic = "/assets/crops/sesame.png";
+  pic = "assets/crops/sesame.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1326,7 +1326,7 @@ class Sesame {
 }
 
 class Flax {
-  pic = "/assets/crops/flax.png";
+  pic = "assets/crops/flax.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1360,7 +1360,7 @@ class Flax {
   }
 }
 class Tea {
-  pic = "/assets/crops/tea.png";
+  pic = "assets/crops/tea.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1395,7 +1395,7 @@ class Tea {
 }
 
 class Rubber {
-  pic = "/assets/crops/rubber.png";
+  pic = "assets/crops/rubber.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1430,7 +1430,7 @@ class Rubber {
 }
 
 class Guava {
-  pic = "/assets/crops/guava.png";
+  pic = "assets/crops/guava.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1464,7 +1464,7 @@ class Guava {
   }
 }
 class Papaya {
-  pic = "/assets/crops/papaya.png";
+  pic = "assets/crops/papaya.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1498,7 +1498,7 @@ class Papaya {
   }
 }
 class Pineapple {
-  pic = "/assets/crops/pineapple.png";
+  pic = "assets/crops/pineapple.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1533,7 +1533,7 @@ class Pineapple {
 }
 
 class Watermelon {
-  pic = "/assets/crops/watermelon.png";
+  pic = "assets/crops/watermelon.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1567,7 +1567,7 @@ class Watermelon {
   }
 }
 class Mango {
-  pic = "/assets/crops/mango.png";
+  pic = "assets/crops/mango.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1602,7 +1602,7 @@ class Mango {
 }
 
 class Banana {
-  pic = "/assets/crops/banana.png";
+  pic = "assets/crops/banana.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1637,7 +1637,7 @@ class Banana {
 }
 
 class Apple {
-  pic = "/assets/crops/apple.png";
+  pic = "assets/crops/apple.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1672,7 +1672,7 @@ class Apple {
 }
 
 class Grapes {
-  pic = "/assets/crops/grapes.png";
+  pic = "assets/crops/grapes.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1707,7 +1707,7 @@ class Grapes {
 }
 
 class Orange {
-  pic = "/assets/crops/orange.png";
+  pic = "assets/crops/orange.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1742,7 +1742,7 @@ class Orange {
 }
 
 class Lemon {
-  pic = "/assets/crops/ .png";
+  pic = "assets/crops/ .png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1777,7 +1777,7 @@ class Lemon {
 }
 
 class Pomegranate {
-  pic = "/assets/crops/pomegranate.png";
+  pic = "assets/crops/pomegranate.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1811,7 +1811,7 @@ class Pomegranate {
   }
 }
 class Muskmelon {
-  pic = "/assets/crops/muskmelon.png";
+  pic = "assets/crops/muskmelon.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1846,7 +1846,7 @@ class Muskmelon {
 }
 
 class Lychee {
-  pic = "/assets/crops/lychee.png";
+  pic = "assets/crops/lychee.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1880,7 +1880,7 @@ class Lychee {
   }
 }
 class Peach {
-  pic = "/assets/crops/peach.png";
+  pic = "assets/crops/peach.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1915,7 +1915,7 @@ class Peach {
 }
 
 class Plum {
-  pic = "/assets/crops/plum.png";
+  pic = "assets/crops/plum.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1950,7 +1950,7 @@ class Plum {
 }
 
 class Cherry {
-  pic = "/assets/crops/cherry.png";
+  pic = "assets/crops/cherry.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -1984,7 +1984,7 @@ class Cherry {
   }
 }
 class Jackfruit {
-  pic = "/assets/crops/jackfruit.png";
+  pic = "assets/crops/jackfruit.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2019,7 +2019,7 @@ class Jackfruit {
 }
 
 class Fig {
-  pic = "/assets/crops/fig.png";
+  pic = "assets/crops/fig.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2054,7 +2054,7 @@ class Fig {
 }
 
 class Date {
-  pic = "/assets/crops/date.png";
+  pic = "assets/crops/date.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2089,7 +2089,7 @@ class Date {
 }
 
 class Apricot {
-  pic = "/assets/crops/apricot.png";
+  pic = "assets/crops/apricot.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2123,7 +2123,7 @@ class Apricot {
   }
 }
 class Strawberry {
-  pic = "/assets/crops/strawberry.png";
+  pic = "assets/crops/strawberry.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2158,7 +2158,7 @@ class Strawberry {
 }
 
 class Raspberry {
-  pic = "/assets/crops/raspberry.png";
+  pic = "assets/crops/raspberry.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2193,7 +2193,7 @@ class Raspberry {
 }
 
 class Blueberry {
-  pic = "/assets/crops/blueberry.png";
+  pic = "assets/crops/blueberry.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2227,7 +2227,7 @@ class Blueberry {
   }
 }
 class Avocado {
-  pic = "/assets/crops/avocado.png";
+  pic = "assets/crops/avocado.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2262,7 +2262,7 @@ class Avocado {
 }
 
 class Tomato {
-  pic = "/assets/crops/tomato.png";
+  pic = "assets/crops/tomato.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2296,7 +2296,7 @@ class Tomato {
   }
 }
 class Carrot {
-  pic = "/assets/crops/carrot.png";
+  pic = "assets/crops/carrot.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2331,7 +2331,7 @@ class Carrot {
 }
 
 class Cabbage {
-  pic = "/assets/crops/cabbage.png";
+  pic = "assets/crops/cabbage.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2366,7 +2366,7 @@ class Cabbage {
 }
 
 class Cauliflower {
-  pic = "/assets/crops/cauliflower.png";
+  pic = "assets/crops/cauliflower.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2401,7 +2401,7 @@ class Cauliflower {
 }
 
 class Broccoli {
-  pic = "/assets/crops/broccoli.png";
+  pic = "assets/crops/broccoli.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2436,7 +2436,7 @@ class Broccoli {
 }
 
 class Spinach {
-  pic = "/assets/crops/spinach.png";
+  pic = "assets/crops/spinach.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2470,7 +2470,7 @@ class Spinach {
   }
 }
 class Lettuce {
-  pic = "/assets/crops/lettuce.png";
+  pic = "assets/crops/lettuce.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2505,7 +2505,7 @@ class Lettuce {
 }
 
 class Cucumber {
-  pic = "/assets/crops/cucumber.png";
+  pic = "assets/crops/cucumber.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2540,7 +2540,7 @@ class Cucumber {
 }
 
 class Radish {
-  pic = "/assets/crops/radish.png";
+  pic = "assets/crops/radish.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2574,7 +2574,7 @@ class Radish {
   }
 }
 class Potato {
-  pic = "/assets/crops/potato.png";
+  pic = "assets/crops/potato.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2608,7 +2608,7 @@ class Potato {
   }
 }
 class Okra {
-  pic = "/assets/crops/okra.png";
+  pic = "assets/crops/okra.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2643,7 +2643,7 @@ class Okra {
 }
 
 class ChiliPeppers {
-  pic = "/assets/crops/chili_peppers.png";
+  pic = "assets/crops/chili_peppers.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2678,7 +2678,7 @@ class ChiliPeppers {
 }
 
 class Capsicum {
-  pic = "/assets/crops/capsicum.png";
+  pic = "assets/crops/capsicum.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2713,7 +2713,7 @@ class Capsicum {
 }
 
 class Pumpkin {
-  pic = "/assets/crops/pumpkin.png";
+  pic = "assets/crops/pumpkin.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2747,7 +2747,7 @@ class Pumpkin {
   }
 }
 class Turnip {
-  pic = "/assets/crops/turnip.png";
+  pic = "assets/crops/turnip.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2782,7 +2782,7 @@ class Turnip {
 }
 
 class Beetroot {
-  pic = "/assets/crops/beetroot.png";
+  pic = "assets/crops/beetroot.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2817,7 +2817,7 @@ class Beetroot {
 }
 
 class Brinjal {
-  pic = "/assets/crops/brinjal.png";
+  pic = "assets/crops/brinjal.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2851,7 +2851,7 @@ class Brinjal {
   }
 }
 class Onion {
-  pic = "/assets/crops/onion.png";
+  pic = "assets/crops/onion.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2885,7 +2885,7 @@ class Onion {
   }
 }
 class Squash {
-  pic = "/assets/crops/squash.png";
+  pic = "assets/crops/squash.png";
 
   constructor(lang) {
     if (lang === "hi") {
@@ -2920,8 +2920,7 @@ class Squash {
 }
 
 class SweetPotato {
-  pic = "/assets/crops/sweet_potato.png";
-
+  pic = "assets/crops/sweet_potato.png";
   constructor(lang) {
     if (lang === "hi") {
       this.BestSeasonToGrow = "गर्मी का मौसम: मार्च-मई";
@@ -2954,8 +2953,7 @@ class SweetPotato {
   }
 }
 class Ginger {
-  pic = "/assets/crops/ginger.png";
-
+  pic = "assets/crops/ginger.png";
   constructor(lang) {
     if (lang === "hi") {
       this.BestSeasonToGrow = "वर्षा ऋतु में";
@@ -2988,8 +2986,7 @@ class Ginger {
   }
 }
 class Garlic {
-  pic = "/assets/crops/garlic.png";
-
+  pic = "assets/crops/garlic.png";
   constructor(lang) {
     if (lang === "hi") {
       this.BestSeasonToGrow = "सर्दियों में";
